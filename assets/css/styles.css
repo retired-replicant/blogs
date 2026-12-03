@@ -491,6 +491,15 @@ footer {
   font-style: italic;
 }
 
+.footer-logo .footer-email {
+  color: #ccc;
+  overflow-wrap: anywhere;
+}
+
+.footer-logo .footer-email:hover {
+  color: #82aaff;
+}
+
 .footer-links ul {
   list-style: none;
 }
